@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="pt-br">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Aula 09/03/2026</title>
+  </head>
+  <body>
+    <h1>Aula 09/03/2026</h1>
+    <p>Na aula de hoje....</p>
+    <br />
+
+    <!-- <label for="">Nome:</label>
+    <input type="text" />
+    <br />
+    <label for="">Senha:</label>
+    <input type="password" />
+    <br /><br />
+    <label for="">Descrição:</label>
+    <textarea name="" id="" cols="10" rows="2"></textarea>
+    <br />
+    <button>❤️</button>
+    <button>👍</button>
+     -->
+
+    <form id="formulario">
+      <label for="usuario">Usuário:</label>
+      <input required type="text" />
+      <br />
+      <label for="senha">Senha:</label>
+      <input required type="password" />
+      <br />
+      <label for="cidade">Cidade:</label>
+      <select required name="cidade" id="cidade">
+        <option value="saojose">São José</option>
+        <option value="palhoca">Palhoça</option>
+        <option value="florianopolis">Florianópolis</option>
+      </select>
+      <br />
+      <p>Sexo:</p>
+      <label for="masculino">Masculino:</label>
+      <input checked required name="sexo" value="masculino" type="radio" />
+      <br />
+      <label for="feminino">Feminino:</label>
+      <input required name="sexo" value="feminino" type="radio" />
+
+      <br />
+      <br />
+      <label for="termos">Aceito os termos e condições</label>
+      <input checked name="termos" type="checkbox" />
+
+      <br /><br />
+      <button type="submit">Enviar dados</button>
+    </form>
+  </body>
+</html>
